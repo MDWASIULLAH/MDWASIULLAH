@@ -1,45 +1,46 @@
-# 👋 Hi, I'm Md Wasiullah
+﻿# Hi, I'm Md Wasiullah
 
-![AI-ML](https://cdn.pixabay.com/photo/2024/01/29/22/47/ai-generated-8540913_1280.jpg)
+**I build Android tools and explore AI, machine learning, and creative computing.**
 
-Welcome to my GitHub profile! I am deeply passionate about **Artificial Intelligence** and **Machine Learning**, continuously exploring new techniques to build intelligent, data-driven solutions that make a meaningful impact.
+[Portfolio](https://md-wasiullah.netlify.app/) &nbsp; / &nbsp; [LinkedIn](https://www.linkedin.com/in/md-wasiullah-497209257/) &nbsp; / &nbsp; [Repositories](https://github.com/MDWASIULLAH?tab=repositories)
 
----
+![A robotic hand holding a luminous neural network](https://cdn.pixabay.com/photo/2024/01/29/22/47/ai-generated-8540913_1280.jpg)
 
-## 🚀 About Me
+<img src="assets/dotted-divider.svg" width="100%" alt="" />
 
-- 🔍 **AI/ML Enthusiast** | Exploring deep learning, predictive modeling, and intelligent systems.
-- 🛠 **Developer** | Proficient in Python, C, and problem-solving with structured, efficient code.
-- 🎨 **Creative Technologist** | Merging technology with artistic pursuits, including anime-inspired designs.
-- 📊 **Data Science Explorer** | Leveraging machine learning for insightful decision-making.
+## Featured project
 
----
+### Folio | A local-first Android workspace
 
-## 🏆 Areas of Expertise
+I build Folio for everyday work with files on Android. It brings together document and media previews, PDF scanning and OCR, a private vault, and **Folio Studio** for editing designs and documents.
 
-- **Artificial Intelligence** – Developing models that enhance automation and decision-making.
-- **Machine Learning** – Crafting intelligent algorithms that continuously improve with data.
-- **Deep Learning** – Investigating neural networks to extract complex insights.
-- **Data Science** – Transforming raw data into actionable intelligence.
-- **Tech & Creativity Fusion** – Exploring AI-powered visual storytelling.
+[Visit Folio](https://folio-public-site.vercel.app/) &nbsp; / &nbsp; [Website source](https://github.com/MDWASIULLAH/Folio) &nbsp; / &nbsp; [Folio support](https://folio-public-site.vercel.app/support/)
 
----
+## Explore my work
 
-## 📂 Featured Projects
+| Project | What you'll find |
+| --- | --- |
+| [Jarvis](https://github.com/MDWASIULLAH/jarvis) | A Python assistant project |
+| [Code Converter Studio](https://github.com/MDWASIULLAH/Code-Converter-Studio) | A JavaScript project for code conversion |
+| [KIIT Events](https://github.com/MDWASIULLAH/Kiit-Events) | A web project centered on campus events |
 
-| **Project Name**   | **Description** |
-|-------------------|------------------------------------------------|
-| **SmartPredictor** | AI-powered time-series forecasting model. |
-| **DeepArt** | Creative deep learning project inspired by anime and Ghibli aesthetics. |
-| **DataInsights** | Analytical toolkit for uncovering patterns in complex datasets. |
+## What I'm exploring
 
-✨ Explore my repositories for more innovative projects and contributions.
+- **AI and machine learning** — Predictive modeling, deep learning, and making data easier to work with.
+- **Android engineering** — Local-first file workflows, document rendering, and touch interactions.
+- **Creative computing** — Visual storytelling and tools that give people room to experiment.
 
----
+## Tools I work with
 
-## 🛠 Tech Stack
+| Area | Tools |
+| --- | --- |
+| Android | Java, Android Studio, Gradle |
+| Data and ML | Python, pandas, scikit-learn, TensorFlow, PyTorch |
+| Web | HTML, CSS, JavaScript |
+| Development | C, Git, Docker, VS Code |
 
-```yaml
-Programming: Python, C, Java  
-Frameworks: TensorFlow, PyTorch, scikit-learn, Pandas  
-Tools: Git, Docker, VS Code
+<img src="assets/dotted-divider.svg" width="100%" alt="" />
+
+## Connect
+
+I'm interested in conversations about Android, applied AI, and creative software. You can find me through my [portfolio](https://md-wasiullah.netlify.app/) or on [LinkedIn](https://www.linkedin.com/in/md-wasiullah-497209257/).
