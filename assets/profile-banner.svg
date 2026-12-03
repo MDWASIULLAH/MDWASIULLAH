@@ -1,0 +1,21 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" role="img" aria-label="Md Wasiullah · Android development and machine learning">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101827"/><stop offset="1" stop-color="#20234a"/></linearGradient>
+    <linearGradient id="ink"><stop stop-color="#77ded3"/><stop offset="1" stop-color="#b5a8ff"/></linearGradient>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#afc1e8" opacity=".24"/></pattern>
+  </defs>
+  <rect width="1000" height="300" rx="22" fill="url(#bg)"/>
+  <rect x="480" width="510" height="300" rx="22" fill="url(#dots)"/>
+  <g fill="none" stroke="url(#ink)" stroke-width="2">
+    <rect x="685" y="39" width="137" height="223" rx="24" fill="#182039"/>
+    <path d="M732 55h43M736 244h36"/>
+    <path d="M609 95h42l48 39h50m-127 84h35l43-31h49m6-26h64l59-48h35m-94 73 37 30h65"/>
+    <path d="m729 147 22 13-22 13m43 0h23" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g fill="#87e1d6"><circle cx="609" cy="95" r="5"/><circle cx="622" cy="218" r="5"/><circle cx="913" cy="113" r="5"/><circle cx="921" cy="216" r="5"/></g>
+  <g font-family="sans-serif">
+    <text x="56" y="115" fill="#81e2d5" font-size="18" letter-spacing="4">ANDROID / AI &amp; ML</text>
+    <text x="53" y="180" fill="#f5f6ff" font-size="59" font-weight="700">Md Wasiullah</text>
+    <text x="56" y="222" fill="#c8cdef" font-size="21">Building Folio and exploring applied ML</text>
+  </g>
+</svg>
