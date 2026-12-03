@@ -1,6 +1,6 @@
 # Hi, I'm Md Wasiullah
 
-**I build Android tools and explore AI, machine learning, and creative computing.**
+I build **Folio**, a local-first Android app for reading, scanning, and editing files. My other work explores Python assistants, machine learning, and tools for developers.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-147D85?style=flat-square&logo=googlechrome&logoColor=white)](https://md-wasiullah.netlify.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/md-wasiullah-497209257/)
@@ -8,19 +8,15 @@
 
 ![Md Wasiullah. Android development and machine learning.](assets/profile-banner.svg)
 
-## Recognition
-
-**Winner ? Microsoft Learn Student Ambassadors (MLSA) Hackathon**
+**Hackathon winner** &middot; Microsoft Learn Student Ambassadors (MLSA) Hackathon
 
 <img src="assets/dotted-divider.svg" width="100%" alt="" />
 
-## Featured project
+## Folio for Android
 
-### Folio | A local-first Android workspace
+A timetable, a scanned handout, and a design draft each need a different tool. I built Folio to work with all three on my phone.
 
-I build Folio for everyday work with files on Android. It brings together document and media previews, PDF scanning and OCR, a private vault, and **Folio Studio** for editing designs and documents.
-
-| Workflow | What I build in Folio |
+| Task | Inside Folio |
 | --- | --- |
 | Read and organize | Document, spreadsheet, photo, and media previews |
 | Capture and extract | Scan pages to PDF and extract text with OCR |
@@ -29,21 +25,21 @@ I build Folio for everyday work with files on Android. It brings together docume
 
 [Visit Folio](https://folio-public-site.vercel.app/) &nbsp; / &nbsp; [Website source](https://github.com/MDWASIULLAH/Folio) &nbsp; / &nbsp; [Folio support](https://folio-public-site.vercel.app/support/)
 
-## Explore my work
+## Selected repositories
 
 | Project | What you'll find |
 | --- | --- |
-| [Jarvis](https://github.com/MDWASIULLAH/jarvis) | A Python assistant project |
-| [Code Converter Studio](https://github.com/MDWASIULLAH/Code-Converter-Studio) | A JavaScript project for code conversion |
-| [KIIT Events](https://github.com/MDWASIULLAH/Kiit-Events) | A web project centered on campus events |
+| [Jarvis](https://github.com/MDWASIULLAH/jarvis) | Explore the source of my Python assistant |
+| [Code Converter Studio](https://github.com/MDWASIULLAH/Code-Converter-Studio) | A JavaScript tool for converting code |
+| [KIIT Events](https://github.com/MDWASIULLAH/Kiit-Events) | A campus events website for KIIT |
 | [StructuereX](https://github.com/MDWASIULLAH/StructuereX) | JavaScript project |
-| [Portfolio source](https://github.com/MDWASIULLAH/portfolio1) | Source for my portfolio project |
+| [Portfolio source](https://github.com/MDWASIULLAH/portfolio1) | The HTML and CSS behind my portfolio project |
 
-## What I'm exploring
+## Engineering questions I'm exploring
 
-- **AI and machine learning** — Predictive modeling, deep learning, and making data easier to work with.
-- **Android engineering** — Local-first file workflows, document rendering, and touch interactions.
-- **Creative computing** — Visual storytelling and tools that give people room to experiment.
+- **Android interaction design** &mdash; How should a pinch gesture behave when a reader is zooming a page versus resizing an object on it?
+- **Document processing** &mdash; How can an OCR reader preserve the order of headings, paragraphs, and tables on a scanned page?
+- **Machine learning** &mdash; How much does a more complex model improve on a simple baseline, and which examples still trip it up?
 
 ## Tools I work with
 
